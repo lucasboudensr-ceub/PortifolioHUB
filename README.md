@@ -1,6 +1,6 @@
 # Portifolio
 
-Projeto Java simples criado com Maven. No estado atual, a aplicacao executa uma classe principal e imprime uma mensagem de boas-vindas no console.
+Projeto Java simples criado com Maven. A aplicacao inicia um servidor web local, abre o navegador automaticamente e apresenta uma pagina estilizada do PortifolioHUB.
 
 ## Tecnologias
 
@@ -43,18 +43,18 @@ mvn clean compile
 Execute a classe principal:
 
 ```bash
-mvn exec:java -Dexec.mainClass="org.example.Main"
+mvn exec:java
 ```
 
-Caso o plugin `exec-maven-plugin` nao esteja configurado, tambem e possivel executar pela IDE, como IntelliJ IDEA, abrindo o projeto Maven e rodando a classe `Main`.
+Tambem e possivel executar pela IDE, como IntelliJ IDEA, abrindo o projeto Maven e rodando a classe `Main`.
 
 ## Funcionalidade atual
 
-Ao executar o projeto, a aplicacao imprime:
+Ao executar o projeto, a aplicacao:
 
-```text
-Bem Vindo ao Portfolio!
-```
+- inicia um servidor HTTP local em uma porta livre;
+- abre uma pagina web estilizada no navegador;
+- apresenta o PortifolioHUB, tecnologias usadas e link para o repositorio.
 
 ## Observacoes
 
